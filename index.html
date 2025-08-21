@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>027｜Theme Toggle (Dark / Light)</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="card" aria-labelledby="title">
+        <div class="row">
+          <div>
+            <h1 id="title">Dark / Light Theme Toggle</h1>
+            <p id="statusText" class="muted">現在のテーマ: 自動（OSに追従）</p>
+          </div>
+
+          <div class="controls" role="group" aria-label="テーマ切替">
+            <button id="autoBtn"  class="btn" type="button" aria-pressed="true">Auto</button>
+            <button id="lightBtn" class="btn" type="button" aria-pressed="false">Light</button>
+            <button id="darkBtn"  class="btn" type="button" aria-pressed="false">Dark</button>
+          </div>
+        </div>
+
+        <div class="demo">
+          <p>テーマを切り替えてコントラストや可読性の違いを体験してみましょう。</p>
+          <p><code>localStorage</code> に保存して、次回アクセス時に復元します。</p>
+        </div>
+
+        <footer class="footer">
+          <small>027 Theme Toggle</small>
+        </footer>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
